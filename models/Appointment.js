@@ -16,3 +16,5 @@ const appointmentSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 export default mongoose.model('Appointment', appointmentSchema);
+
+// Appointment model: stores user appointment meta. Timestamps track creation/updates.

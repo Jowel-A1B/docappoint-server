@@ -13,6 +13,9 @@ const generateToken = (user) => {
   );
 };
 
+// Auth routes: register, login, social-login, logout and profile update.
+// Tokens are set as httpOnly cookies to be used with `withCredentials` on client.
+
 // Register
 router.post('/register', async (req, res) => {
   try {

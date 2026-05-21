@@ -1,6 +1,9 @@
 import express from 'express';
 import Doctor from '../models/Doctor.js';
 
+// Doctors routes: provide listing, single fetch, top-rated and a seed endpoint.
+// Seed endpoint is intended for initial dev population only.
+
 const router = express.Router();
 
 // Get all doctors (with optional search)

@@ -10,3 +10,5 @@ const reviewSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 export default mongoose.model('Review', reviewSchema);
+
+// Review model: rating is required and constrained between 1 and 5.

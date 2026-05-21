@@ -4,6 +4,8 @@ import verifyToken from '../middleware/verifyToken.js';
 
 const router = express.Router();
 
+// Appointments routes: create, read user-specific, update and delete.
+// All modifying routes require authentication via `verifyToken` middleware.
 // Book appointment
 router.post('/', verifyToken, async (req, res) => {
   try {

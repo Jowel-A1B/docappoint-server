@@ -4,6 +4,8 @@ import verifyToken from '../middleware/verifyToken.js';
 
 const router = express.Router();
 
+// Reviews routes: fetch reviews by doctor and allow authenticated users to post.
+
 // Get reviews for a doctor
 router.get('/:doctorId', async (req, res) => {
   try {

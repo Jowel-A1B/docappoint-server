@@ -14,3 +14,6 @@ const doctorSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 export default mongoose.model('Doctor', doctorSchema);
+
+// Doctor model: fields chosen for listing and detail views.
+// Keep schema changes in sync with client expectations (fee, rating, availability).

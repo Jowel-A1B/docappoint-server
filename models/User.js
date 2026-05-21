@@ -9,3 +9,5 @@ const userSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 export default mongoose.model('User', userSchema);
+
+// User model: `provider` marks social login source; password is optional for social users.
